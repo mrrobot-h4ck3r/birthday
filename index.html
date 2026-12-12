@@ -1,169 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100b20">
+<meta name="description" content="A little universe made for someone very special.">
+<title>For You, Always ♡</title>
+<script>
 
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>For My Baby ❤️</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap"
-        rel="stylesheet">
-
+const CONFIG = {
+  name: 'My Baby',
+  sender: 'Ankush',
+  birthday: '2006-07-28T00:00:00+04:45', // REPLACE with her actual next birthday, including year and timezone
+  capsuleUnlock: '', // Optional date; empty means she can open it whenever she wants
+  dedication: 'Every heartbeat, every second, every little thought — somehow, they all lead back to you.',
+  letter: [
+    'My favorite person,',
+    'I wanted to give you something a little different this year. Something you can come back to whenever you need a smile, a little warmth, or a reminder that you matter.',
+    'There are so many things I wish I could put into words, but sometimes even the right words feel too small. So I made this little corner of the universe just for you.',
+    'I hope your birthday brings you the kind of happiness that stays long after the candles go out. I hope you keep finding reasons to laugh, to dream, to be proud of yourself, and to love the person you are becoming.',
+    'You never have to be perfect to deserve beautiful things. Just being you is more than enough.',
+    'Happy birthday, my baby. Thank you for being you. ♡'
+  ],
+  reasons: [
+    'Your smile deserves a thousand little celebrations.', 'You make ordinary days feel a little more special.', 'There is something beautiful about the way you are simply yourself.', 'I love the thought of seeing you happy.', 'You deserve kindness, especially from yourself.', 'Even the smallest things about you can make me smile.', 'Your dreams matter, and I hope you never stop chasing them.', 'You are more than the things you worry about.', 'Your happiness is always worth celebrating.', 'You deserve a love that feels peaceful, not complicated.', 'You remind me how much the little things matter.', 'Because there is only one you in this entire universe.', 'I hope you always know how precious your presence is.', 'You deserve to be proud of every small step you take.', 'The world could use more of your light.', 'You make this little website worth every line of code.'
+  ],
+  memories: [
+    { title:'The beginning', tag:'01 · Once upon a time', text:'Some people arrive in our lives and make us see the ordinary a little differently. This page is for the beginning of a story that means something to me.', photo:'' },
+    { title:'The little things', tag:'02 · In between', text:'A smile, a conversation, a quiet moment — the smallest things can become the ones we remember most.', photo:'' },
+    { title:'All that comes next', tag:'03 · Still unwritten', text:'Here is to more laughter, more beautiful days, and more memories worth keeping.', photo:'' }
+  ],
+  compliments: ['You are enough, exactly as you are.', 'Your smile is a little piece of sunshine.', 'You deserve the gentlest kind of happiness.', 'Never forget how wonderfully unique you are.', 'The world is a little brighter with you in it.', 'You are worth celebrating on ordinary days, too.'],
+  gifts: [
+    { icon:'♡', title:'A little reassurance', text:'For the days when you doubt yourself: you are doing better than you think. Be gentle with yourself.' },
+    { icon:'✦', title:'A pocket full of sunshine', text:'May the small things make you smile today — a favorite song, a warm drink, a beautiful sky.' },
+    { icon:'☾', title:'A peaceful night', text:'May your worries feel a little lighter, your dreams a little sweeter, and tomorrow a little brighter.' }
+  ],
+  capsule: 'Whenever you read this, I hope you are smiling. I hope life has been kind to you, and even if it has not, I hope you know that you deserve all the good things that are still on their way. Never stop believing in yourself. This little universe will always be here to remind you how special you are.',
+  finalMessage: 'Of all the stars in all the skies, this little corner of the universe is yours.'
+};
+</script>
+<style>
+:root{color-scheme:dark;--bg:#100b20;--panel:#20152f;--ink:#fff2f7;--muted:#c6b3d0;--rose:#f6a7c6;--gold:#f3d5a0;--line:rgba(242,195,223,.15);--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:radial-gradient(ellipse at 80% 8%,#39203d 0,transparent 35%),radial-gradient(ellipse at 0% 50%,#2b183d 0,transparent 43%),var(--bg);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:hidden}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:4px}button:disabled{cursor:not-allowed;opacity:.65}a{color:inherit;text-decoration:none}button{color:inherit}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.14}h2{font-size:clamp(2.25rem,5vw,3.8rem);letter-spacing:-.05em}h3{font-size:1.55rem}p{color:var(--muted)}::selection{background:#f6a7c6;color:#241328}.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}.eyebrow{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:650;display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:22px;height:1px;background:var(--gold)}.section{padding:82px 0;border-top:1px solid var(--line);position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}.section-head h2{margin-top:10px}.section-head>p{max-width:370px;font-size:.94rem}.pill,.primary,.ghost{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--line);border-radius:100px;padding:12px 20px;background:transparent;font-weight:600;font-size:.87rem;transition:transform .2s,background .2s,border .2s}.primary{background:linear-gradient(110deg,#f7bfd1,#e88ab1);color:#311629;border:0;box-shadow:0 8px 34px #d878a239}.primary:hover,.ghost:hover,.pill:hover{transform:translateY(-2px)}.ghost:hover,.pill:hover{background:#ffffff0b;border-color:#f6a7c66b}.small{font-size:.76rem;color:var(--muted)}.accent{color:var(--rose)}.glass{background:linear-gradient(145deg,#2d1c40c9,#1b122cc9);border:1px solid var(--line);border-radius:24px;box-shadow:0 18px 70px #0002}.sky{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}.star{position:absolute;background:#ffe6d7;border-radius:50%;opacity:.55;animation:twinkle var(--duration) ease-in-out infinite alternate;animation-delay:var(--delay)}@keyframes twinkle{0%{opacity:.15;transform:scale(.75)}100%{opacity:.95;transform:scale(1.25)}}.shoot{position:absolute;width:100px;height:1px;top:20%;left:80%;background:linear-gradient(90deg,transparent,#fff2d1);transform:rotate(-35deg);opacity:0;animation:shoot 13s linear infinite}@keyframes shoot{0%,70%{opacity:0;translate:0 0}72%{opacity:.8}78%{opacity:0;translate:-500px 350px}100%{opacity:0}}.topbar{position:sticky;top:0;z-index:10;background:#100b20d9;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:65px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-family:var(--serif);font-size:1.15rem;display:flex;align-items:center;gap:9px;white-space:nowrap}.brand-mark{font-size:1.6rem;color:var(--rose)}.navlinks{display:flex;gap:25px;font-size:.79rem;color:var(--muted)}.navlinks a:hover{color:var(--rose)}.music{padding:8px 14px;font-size:.78rem}.hero{min-height:600px;display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center;padding-block:68px 48px}.hero-copy h1{font-size:clamp(3.6rem,7.8vw,6.8rem);letter-spacing:-.075em;line-height:.96;margin:22px 0 25px}.hero-copy h1 em{font-weight:400;color:var(--rose);display:block}.hero-copy p{max-width:510px;font-size:1.06rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.hero-note{margin-top:28px;display:flex;align-items:center;gap:9px;font-size:.78rem;color:var(--muted)}.hero-note:before{content:'✧';color:var(--gold);font-size:1.2rem}.hero-art{aspect-ratio:1/1;position:relative;display:grid;place-items:center;isolation:isolate;min-width:0;overflow:clip}.orbit{position:absolute;inset:9%;border:1px solid #e8b3cb25;border-radius:50%;transform:rotate(-20deg)}.orbit.o2{inset:17%;border-style:dashed;transform:rotate(25deg)}.orbit.o3{inset:0%;border-color:#f6a7c60d;transform:none}.moon{position:absolute;width:58%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff6de,#f1b8c5 32%,#b775a9 61%,#573256 83%);box-shadow:0 0 110px #ec9dba49,inset -28px -18px 50px #43254b71;top:11%;left:21%;overflow:hidden}.moon:after{content:'';position:absolute;inset:0;opacity:.22;background:radial-gradient(ellipse at 30% 55%,#935e85 0 7%,transparent 8%),radial-gradient(ellipse at 60% 25%,#fff 0 4%,transparent 5%),radial-gradient(ellipse at 72% 64%,#80496d 0 10%,transparent 11%)}.spark{position:absolute;color:var(--gold);font-size:1.7rem;animation:twinkle 2s alternate infinite}.spark.s1{left:10%;top:22%}.spark.s2{right:11%;top:42%;font-size:2.3rem;animation-delay:1s}.spark.s3{bottom:14%;left:19%;font-size:1.1rem}.envelope{position:absolute;z-index:2;width:64%;aspect-ratio:1.52;bottom:12%;left:18%;border:0;background:transparent;filter:drop-shadow(0 22px 26px #09040c88);transition:transform .35s}.envelope:hover{transform:translateY(-8px) rotate(-2deg)}.envelope svg{width:100%;height:100%;overflow:visible}.art-caption{position:absolute;bottom:1%;font-family:var(--serif);font-style:italic;color:#e9cbd8;font-size:.9rem;letter-spacing:.05em}.count-card{display:grid;grid-template-columns:1fr 1.4fr;align-items:center;gap:26px;padding:28px 34px;margin-bottom:72px}.count-card h3{margin:7px 0}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.unit{text-align:center;background:#100b205c;border:1px solid var(--line);border-radius:15px;padding:13px 4px}.unit strong{display:block;font:2.2rem/1.2 var(--serif);color:var(--rose);font-variant-numeric:tabular-nums}.unit span{font-size:.64rem;text-transform:uppercase;letter-spacing:.13em;color:var(--muted)}.countdown[hidden]{display:none}.count-message{padding:14px 0;color:var(--gold);font:1.4rem/1.4 var(--serif)}.count-message[hidden]{display:none}.letter-preview{display:grid;grid-template-columns:1.15fr .85fr;overflow:hidden;min-height:340px}.letter-text{padding:42px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.letter-text h3{font-size:2.3rem;margin:14px 0}.letter-text p{max-width:480px;margin-bottom:24px}.letter-art{display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse,#80486455,transparent 70%)}.letter-paper{width:65%;min-height:240px;padding:30px 24px;background:linear-gradient(135deg,#fff0e6,#eac1ca);color:#703c52;transform:rotate(-8deg);border-radius:4px;box-shadow:0 18px 30px #0006;font-family:var(--serif);position:relative}.letter-paper:after{content:'♡';position:absolute;bottom:8px;right:18px;font-size:3.5rem;color:#bc718f}.paper-lines{display:grid;gap:12px;margin-top:22px}.paper-lines i{height:1px;background:#a46d825c;width:100%}.paper-lines i:nth-child(2){width:83%}.paper-lines i:nth-child(4){width:55%}.reason-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:18px}.reason-card{padding:40px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}.reason-num{font-size:.72rem;letter-spacing:.2em;color:var(--gold)}.reason-quote{font:clamp(1.8rem,4vw,3.05rem)/1.25 var(--serif);color:var(--ink);padding:28px 0}.reason-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.reason-actions .ghost{padding:9px 15px}.progress{height:3px;border-radius:8px;background:#ffffff12;overflow:hidden;margin:18px 0 0}.progress div{height:100%;background:linear-gradient(90deg,var(--rose),var(--gold));transition:width .35s}.compliment-card{padding:27px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px}.compliment-card .big-icon{font-size:3rem;color:var(--rose);line-height:1}.compliment-card p{font:1.4rem/1.45 var(--serif);color:#eed1df}.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.memory{padding:22px;overflow:hidden}.memory-visual{height:170px;display:grid;place-items:center;border-radius:13px;background:radial-gradient(ellipse at center,#b7799860,transparent 70%),#291a3c;overflow:hidden;position:relative}.memory-visual:after{content:'';position:absolute;inset:12px;border:1px solid #f7c4dc35;border-radius:8px;pointer-events:none}.memory-visual span{font:4.6rem var(--serif);color:#f4b1cb;text-shadow:0 0 22px #d77ca3}.memory-visual img{width:100%;height:100%;object-fit:cover}.memory small{display:block;color:var(--gold);letter-spacing:.09em;font-size:.65rem;text-transform:uppercase;margin-top:20px}.memory h3{margin:8px 0}.memory p{font-size:.87rem}.garden{padding:32px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px}.garden-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.flower{background:#110b205d;border:1px solid var(--line);border-radius:16px;aspect-ratio:1;display:grid;place-items:center;padding:5px;transition:background .3s,transform .3s}.flower svg{width:77%;height:77%;overflow:visible;transition:transform .4s}.flower .petals{opacity:.28;transform:scale(.45);transform-origin:50% 40%;transition:transform .4s,opacity .4s}.flower.bloom .petals{transform:scale(1);opacity:1}.flower.bloom{background:#7c375344;transform:translateY(-2px)}.garden-copy h3{font-size:2.1rem;margin:12px 0}.garden-copy p{margin-bottom:18px}.garden-msg{min-height:48px;color:var(--rose);font-family:var(--serif);font-size:1.1rem}.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}.gift{padding:26px;text-align:left;min-height:168px;transition:transform .2s,border-color .2s;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:12px}.gift:hover{transform:translateY(-3px);border-color:#f6a7c66b}.gift .symbol{color:var(--rose);font-size:2.2rem;line-height:1}.gift .hint{color:var(--muted);font-size:.78rem;margin-top:auto}.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}.wish,.capsule{padding:34px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}.wish h3,.capsule h3{font-size:2rem}.wish textarea{resize:vertical;min-height:90px;width:100%;border:1px solid var(--line);border-radius:12px;background:#100b2080;padding:12px;color:var(--ink)}.wish textarea::placeholder{color:#a896b4}.wish-status{font-size:.82rem;color:var(--gold);min-height:1.4em;overflow-wrap:anywhere}.capsule .capsule-icon{font-size:2.5rem;color:var(--gold)}.capsule .ghost{margin-top:auto}.constellation{padding:32px;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:26px;margin-top:16px}.constellation h3{font-size:2.1rem;margin:10px 0}.constellation p{margin-bottom:12px}.starfield{position:relative;aspect-ratio:1.65;border:1px solid var(--line);border-radius:18px;background:radial-gradient(ellipse at center,#4d2d5a80,#100b2080);overflow:hidden}.starfield svg{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}.star-node{position:absolute;width:44px;height:44px;border:1px solid transparent;background:transparent;color:#baa0c8;display:grid;place-items:center;font-size:1.7rem;border-radius:50%;transform:translate(-50%,-50%);z-index:1}.star-node:hover,.star-node.lit{color:var(--gold);text-shadow:0 0 15px #f3d5a0}.star-node.lit{border-color:#f3d5a044;background:#f3d5a012}.finale{text-align:center;padding:90px 20px 55px;position:relative;border-top:1px solid var(--line)}.finale .eyebrow{justify-content:center}.finale h2{font-size:clamp(2.5rem,7vw,5rem);max-width:800px;margin:20px auto}.finale p{max-width:520px;margin:0 auto 25px}.heart{color:var(--rose);font-size:3rem;display:inline-block;animation:beat 1.5s ease-in-out infinite}@keyframes beat{0%,100%{transform:scale(1)}30%{transform:scale(1.12)}45%{transform:scale(1)}}.footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.76rem;display:flex;justify-content:space-between;align-items:center;gap:10px}.footer a{color:var(--gold)}dialog{max-width:min(620px,calc(100% - 28px));width:100%;max-height:85dvh;border:1px solid #f6a7c65c;border-radius:24px;background:linear-gradient(145deg,#332044,#1b1229);color:var(--ink);padding:0;box-shadow:0 30px 90px #0009;overflow:auto}dialog[open]{animation:letter-in .38s ease-out both}@keyframes letter-in{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}dialog::backdrop{background:#080510b8;backdrop-filter:blur(7px)}.modal-inner{padding:36px;position:relative}.close{position:absolute;right:15px;top:15px;border:1px solid var(--line);border-radius:50%;background:#ffffff0b;width:36px;height:36px;display:grid;place-items:center;font-size:1.3rem}.modal-inner h2{margin:14px 30px 24px 0;font-size:2.6rem}.modal-inner p{margin:0 0 17px;color:#ead7e6;white-space:pre-wrap;overflow-wrap:anywhere}.modal-sign{font-family:var(--serif);color:var(--rose);font-style:italic;font-size:1.3rem;margin-top:24px}.modal-inner .primary{margin-top:12px}.confetti{position:fixed;pointer-events:none;inset:0;z-index:99;overflow:hidden}.particle{position:absolute;top:-30px;font-size:1.2rem;animation:fall var(--fall) linear forwards;color:var(--c)}@keyframes fall{to{translate:var(--drift) 110vh;rotate:480deg;opacity:.15}}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:100;background:#31213e;border:1px solid var(--line);border-radius:100px;padding:10px 20px;text-align:center;font-size:.85rem;box-shadow:0 8px 30px #0005;max-width:calc(100% - 28px);width:max-content}.toast[hidden]{display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;gap:0;min-height:auto;padding-top:50px;padding-bottom:24px}.hero-copy h1{font-size:clamp(3.6rem,12vw,5.6rem)}.hero-art{width:min(100%,450px);margin:auto}.count-card{grid-template-columns:1fr;padding:22px;margin-bottom:50px;gap:16px}.section{padding:55px 0}.section-head{display:block}.section-head>p{margin-top:12px}.letter-preview,.reason-layout,.garden,.constellation{grid-template-columns:1fr}.letter-art{min-height:245px}.letter-paper{max-width:235px;min-height:190px}.memories{grid-template-columns:1fr 1fr}.memory:last-child{grid-column:1/-1}.garden-grid{max-width:430px;width:100%;margin:auto}.finale{padding:60px 10px 40px}.constellation{gap:12px}}
+@media(max-width:520px){.wrap{width:calc(100% - 28px)}.nav{height:58px}.brand{font-size:1rem}.music{padding:7px 10px}.hero-copy p{font-size:.95rem}.hero-actions{gap:8px}.primary,.ghost{padding:11px 15px;font-size:.81rem}.hero-note{margin-top:18px}.section-head{margin-bottom:22px}.unit strong{font-size:1.75rem}.unit span{font-size:.56rem;letter-spacing:.05em}.countdown{gap:6px}.count-card{padding:18px}.letter-text,.reason-card,.garden,.wish,.capsule,.constellation{padding:23px}.letter-text h3{font-size:2rem}.reason-card{min-height:270px}.memories,.gifts,.duo{grid-template-columns:1fr}.memory:last-child{grid-column:auto}.memory-visual{height:180px}.gift{min-height:130px}.modal-inner{padding:28px 23px}.modal-inner h2{font-size:2.2rem}.footer{flex-wrap:wrap}.star-node{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}.particle{display:none}}
+</style>
 </head>
-
-<body>
-
-   <div id="stars"></div>
-
-<div id="hearts"></div>
-
-<div id="moon" onclick="moonClick()">
-🌙
-</div>
-
-<div id="floatingMessage">
-✨
-</div>
-    <div class="container">
-
-        <h1 id="welcome"></h1>
-        <p id="todayMessage"></p>
-
-       <p class="subtitle">
-
-Every heartbeat...
-
-Every second...
-
-Every smile...
-
-Brings me closer to celebrating the most beautiful girl.
-
-❤️
-
-</p>
-        <div class="countdown">
-
-            <div class="box">
-
-                <h2 id="days">00</h2>
-
-                <span>Days</span>
-
-            </div>
-
-            <div class="box">
-
-                <h2 id="hours">00</h2>
-
-                <span>Hours</span>
-
-            </div>
-
-            <div class="box">
-
-                <h2 id="minutes">00</h2>
-
-                <span>Minutes</span>
-
-            </div>
-
-            <div class="box">
-
-                <h2 id="seconds">00</h2>
-
-                <span>Seconds</span>
-
-            </div>
-
-        </div>
-
-        <div class="buttons">
-
-    <button onclick="openLetter()">💌 Letter</button>
-
-    <button onclick="compliment()">❤️ Compliment</button>
-
-    <button onclick="surprise()">🎁 Surprise</button>
-
-    <button onclick="wish()">🌠 Wish</button>
-
-    <button onclick="flower()">🌸 Flower</button>
-
-    <button onclick="memory()">📖 Memory</button>
-
-    <button onclick="gift()">🎀 Gift</button>
-
-    <button onclick="reason()">💖 Why I Like You</button>
-
-</div>
-<div class="special-buttons">
-
-    <button onclick="magicButton()">
-        ✨ Magic Button
-    </button>
-
-    <button onclick="openTimeCapsule()">
-        🔒 Time Capsule
-    </button>
-
-    <button onclick="nextReason()">
-        💖 Next Reason
-    </button>
-
-</div>
-
-        <div id="messageBox">
-
-            Click a button ❤️
-
-        </div>
-<div class="heartbeat-box">
-
-    ❤️
-
-    <h3 id="heartbeatCounter">0</h3>
-
-    <p>
-        Heartbeats Until Your Birthday
-    </p>
-
-</div>
-        <footer>
-
-<div id="typingFooter"></div>
-
-<p>
-
-No matter which message you read today,
-
-my favorite one is still this:
-
-<strong>
-
-Happy Birthday,
-
-and thank you for being you.
-
-❤️
-
-</strong>
-
-</p>
-
-</footer>
-
-    </div>
-
-    <script src="script.js"></script>
-<button id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
-    ⬆️
-</button>
+<body id="top">
+<div class="sky" id="sky" aria-hidden="true"><span class="shoot"></span></div>
+<header class="topbar"><nav class="wrap nav" aria-label="Main navigation"><a href="#top" class="brand"><span class="brand-mark">♡</span> For you, always.</a><div class="navlinks"><a href="#letter">The letter</a><a href="#reasons">Little reasons</a><a href="#memories">Memories</a><a href="#surprises">Surprises</a></div><button class="pill music" id="music" aria-pressed="false">♫ Music off</button></nav></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy"><div class="eyebrow">A little universe, made for you</div><h1 id="hero-title">Hey, <em id="recipient">my baby.</em></h1><p id="dedication"></p><div class="hero-actions"><button class="primary" data-action="letter">Open your letter <span aria-hidden="true">♡</span></button><a class="ghost" href="#reasons">Explore your universe <span aria-hidden="true">↓</span></a></div><div class="hero-note">Handmade with love, just for you.</div></div>
+<div class="hero-art" aria-label="A moonlit envelope"><div class="orbit"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="moon"></div><span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span><button class="envelope" data-action="letter" aria-label="Open your love letter"><svg viewBox="0 0 300 200" aria-hidden="true"><defs><linearGradient id="env" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6c4d6"/><stop offset="1" stop-color="#cf84a5"/></linearGradient><linearGradient id="flap" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe0e6"/><stop offset="1" stop-color="#e5a5bc"/></linearGradient></defs><rect x="5" y="10" width="290" height="180" rx="12" fill="url(#env)"/><path d="M5 182 L150 69 L295 182" fill="#e6acc1" stroke="#be7798" stroke-width="1"/><path d="M5 15 L150 127 L295 15" fill="url(#flap)" stroke="#cc88a4" stroke-width="1" stroke-linejoin="round"/><circle cx="150" cy="116" r="25" fill="#a94f77" stroke="#c67a99" stroke-width="3"/><path d="M150 127 C145 122 133 116 137 108 C140 102 147 104 150 109 C153 104 160 102 163 108 C167 116 155 122 150 127Z" fill="#ffdbe8"/></svg></button><div class="art-caption">a letter written in the stars</div></div>
+</section>
+<section class="glass count-card" aria-label="Birthday countdown"><div><div class="eyebrow">The day we celebrate you</div><h3 id="count-title">A day worth waiting for.</h3><p class="small" id="count-date"></p></div><div><div class="countdown" id="countdown" hidden><div class="unit"><strong id="days">00</strong><span>Days</span></div><div class="unit"><strong id="hours">00</strong><span>Hours</span></div><div class="unit"><strong id="minutes">00</strong><span>Minutes</span></div><div class="unit"><strong id="seconds">00</strong><span>Seconds</span></div></div><div class="count-message" id="count-message">Every day is a little closer to celebrating you. ♡</div><p class="small" id="heartbeat" hidden></p><button id="celebrate" class="primary" hidden>Celebrate your birthday ✦</button></div></section>
+<section class="section" id="letter"><div class="section-head"><div><div class="eyebrow">Chapter 01 / from my heart</div><h2>Words I saved for you.</h2></div><p>Some feelings deserve more than a text message. This is my little attempt to put them into words.</p></div><div class="glass letter-preview"><div class="letter-text"><div class="eyebrow">Sealed with a little love</div><h3>Dear <span class="accent" data-name></span>,</h3><p>When the world feels too loud, I hope this little corner of it feels like a warm, quiet place for you.</p><button class="primary" data-action="letter">Read the full letter ♡</button></div><div class="letter-art" aria-hidden="true"><div class="letter-paper">To my favorite person,<div class="paper-lines"><i></i><i></i><i></i><i></i></div></div></div></div></section>
+<section class="section" id="reasons"><div class="section-head"><div><div class="eyebrow">Chapter 02 / little reminders</div><h2>Reasons to smile.</h2></div><p>One little reminder at a time, because you deserve to hear beautiful things about yourself.</p></div><div class="reason-layout"><div class="glass reason-card"><div><div class="reason-num" id="reason-num"></div><p class="reason-quote" id="reason-text" aria-live="polite"></p></div><div><div class="reason-actions"><button class="ghost" id="prev" aria-label="Previous reason">←</button><button class="primary" id="next">Next reason ♡</button><button class="ghost" id="random">Surprise me</button></div><div class="progress" aria-hidden="true"><div id="reason-progress"></div></div></div></div><div class="glass compliment-card"><span class="big-icon" aria-hidden="true">✧</span><div class="eyebrow">A tiny compliment</div><p id="compliment-text" aria-live="polite"></p><button class="ghost" id="compliment">Another one ✦</button></div></div></section>
+<section class="section" id="memories"><div class="section-head"><div><div class="eyebrow">Chapter 03 / our little story</div><h2>Pages worth keeping.</h2></div><p>For the moments that matter, the ones still to come, and everything in between.</p></div><div class="memories" id="memory-list"></div></section>
+<section class="section" id="surprises"><div class="section-head"><div><div class="eyebrow">Chapter 04 / just because</div><h2>Little things for you.</h2></div><p>No special reason needed. A few tiny surprises to make this day feel a little more magical.</p></div><div class="glass garden"><div class="garden-copy"><div class="eyebrow">An everlasting garden</div><h3>Flowers that never fade.</h3><p>Tap the little buds to make them bloom. Every flower has something to say.</p><div class="garden-msg" id="garden-msg" aria-live="polite">Choose any flower to begin. ♡</div><button class="ghost" id="bloom-all">Bloom them all</button></div><div class="garden-grid" id="garden-grid"></div></div><div class="gifts" id="gift-list"></div></section>
+<section class="section" id="wishes"><div class="section-head"><div><div class="eyebrow">Chapter 05 / a little magic</div><h2>Somewhere in the stars.</h2></div><p>A wish for your future, a message for another day, and a little constellation made just for you.</p></div><div class="duo"><div class="glass wish"><div class="eyebrow">Make a wish</div><h3>Whisper it to the sky.</h3><p>Think of something you truly want. Write it below, or keep it in your heart.</p><label for="wish-input" class="sr-only">Your wish</label><textarea id="wish-input" maxlength="300" placeholder="I wish for…"></textarea><button class="primary" id="wish-send">Send it to the stars ✦</button><div class="wish-status" id="wish-status" aria-live="polite"></div><span class="small">Stays in this browser only. Nothing is sent to anyone.</span><button class="ghost" id="wish-clear" hidden>Forget my wish</button></div><div class="glass capsule"><span class="capsule-icon" aria-hidden="true">☾</span><div class="eyebrow">Time capsule</div><h3>For another little moment.</h3><p id="capsule-desc">A message to open whenever your heart needs it.</p><button class="ghost" id="capsule-open">Open the time capsule ♡</button><span class="small" id="capsule-status" aria-live="polite"></span></div></div><div class="glass constellation"><div><div class="eyebrow">Secret constellation</div><h3>Connect the little stars.</h3><p>Light up all six stars to discover a hidden message.</p><p class="small" id="star-progress" aria-live="polite">0 of 6 stars lit</p><button class="ghost" id="star-reset">Start again</button></div><div class="starfield" id="starfield"><svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path id="star-path" d="" stroke="#f3d5a0" stroke-width=".35" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></section>
+<section class="finale"><span class="heart" aria-hidden="true">♡</span><div class="eyebrow">And one last thing</div><h2 id="final-message"></h2><p>Happy birthday, <span data-name></span>. May this be the beginning of a beautiful new chapter.</p><button class="primary" id="magic">A little more magic ✨</button></section>
+<footer class="footer"><span>Made with ♡ by <span id="sender"></span> · Just for you.</span><a href="#top">Back to the stars ↑</a></footer>
+</main>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modal-inner"><button class="close" id="modal-close" aria-label="Close message">×</button><div class="eyebrow" id="modal-kicker"></div><h2 id="modal-title"></h2><div id="modal-body"></div><div class="modal-sign" id="modal-sign"></div><button class="primary" id="modal-done">Keep this close ♡</button></div></dialog>
+<div class="confetti" id="confetti" aria-hidden="true"></div><div class="toast" id="toast" role="status" hidden></div>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const setText=(id,text)=>{$(id).textContent=text};
+const dateValue = value => { if(!value) return null; const n=Date.parse(value); return Number.isFinite(n)?n:null; };
+const dateLabel = n => new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'}).format(n);
+const fmt=n=>String(n).padStart(2,'0');
+const create=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
+const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch{return false}},remove(k){try{localStorage.removeItem(k);return true}catch{return false}}};
+setText('recipient',CONFIG.name+'.');setText('dedication',CONFIG.dedication);setText('sender',CONFIG.sender);setText('final-message',CONFIG.finalMessage);document.querySelectorAll('[data-name]').forEach(el=>el.textContent=CONFIG.name);document.title='For '+CONFIG.name+', Always ♡';
+for(let i=0;i<90;i++){const star=create('i','star');const s=0.7+Math.random()*2;Object.assign(star.style,{left:Math.random()*100+'%',top:Math.random()*100+'%',width:s+'px',height:s+'px'});star.style.setProperty('--duration',(1.4+Math.random()*4)+'s');star.style.setProperty('--delay',(-Math.random()*5)+'s');$('sky').append(star)}
+let toastTimer;function toast(msg){clearTimeout(toastTimer);setText('toast',msg);$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,3600)}
+function confetti(){if(reduced.matches)return;const box=$('confetti');box.replaceChildren();const symbols=['♡','✦','✧','♥','·'];const colors=['#f6a7c6','#f3d5a0','#e2b5ff','#fff0e7'];for(let i=0;i<55;i++){const p=create('span','particle',symbols[i%symbols.length]);p.style.left=Math.random()*100+'%';p.style.setProperty('--fall',(2+Math.random()*2.3)+'s');p.style.setProperty('--drift',(-100+Math.random()*200)+'px');p.style.setProperty('--c',colors[i%colors.length]);p.style.animationDelay=Math.random()*.5+'s';p.addEventListener('animationend',()=>p.remove(),{once:true});box.append(p)}setTimeout(()=>{for(const p of box.children)if(p.getAnimations().every(a=>a.playState==='finished'))p.remove()},5200)}
+const modal=$('modal');let modalTrigger=null;
+function openMessage(kicker,title,paragraphs,signature=''){modalTrigger=document.activeElement;setText('modal-kicker',kicker);setText('modal-title',title);$('modal-body').replaceChildren(...paragraphs.map(t=>create('p','',t)));setText('modal-sign',signature);if(!modal.open)modal.showModal();$('modal-close').focus()}
+function closeMessage(){if(modal.open)modal.close()}
+$('modal-close').addEventListener('click',closeMessage);$('modal-done').addEventListener('click',closeMessage);modal.addEventListener('click',e=>{if(e.target===modal)closeMessage()});modal.addEventListener('close',()=>{if(modalTrigger instanceof HTMLElement)modalTrigger.focus()});
+function letter(){openMessage('A letter for you','To '+CONFIG.name+',',CONFIG.letter,'With love, '+CONFIG.sender+' ♡')}
+document.querySelectorAll('[data-action="letter"]').forEach(btn=>btn.addEventListener('click',letter));
+const birthday=dateValue(CONFIG.birthday);let birthdayShown=false;
+function updateCountdown(){if(birthday===null)return;const remaining=birthday-Date.now();setText('count-date','Counting down to '+dateLabel(birthday)+' (India time)');if(remaining<=0){$('countdown').hidden=true;$('heartbeat').hidden=true;$('count-message').hidden=false;$('celebrate').hidden=false;setText('count-title','Your special day has arrived!');setText('count-message','Happy birthday, '+CONFIG.name+'! ♡');if(!birthdayShown){birthdayShown=true;confetti()}return}const sec=Math.ceil(remaining/1000);$('countdown').hidden=false;$('count-message').hidden=true;$('heartbeat').hidden=false;setText('days',fmt(Math.floor(sec/86400)));setText('hours',fmt(Math.floor(sec/3600)%24));setText('minutes',fmt(Math.floor(sec/60)%60));setText('seconds',fmt(sec%60));setText('heartbeat','~'+Math.ceil(remaining/60000*72).toLocaleString('en-IN')+' imagined heartbeats to go ♡ (at 72 bpm)')}
+updateCountdown();if(birthday!==null)setInterval(updateCountdown,1000);
+$('celebrate').addEventListener('click',()=>{confetti();openMessage('Today is yours','Happy birthday, '+CONFIG.name+'!', ['May this year give you peace, laughter, beautiful surprises and all the love you deserve.','Close your eyes, make a wish, and know that today is a day to celebrate YOU.'], 'With love, '+CONFIG.sender)});
+let reason=0;function drawReason(){setText('reason-num','REASON '+fmt(reason+1)+' / '+fmt(CONFIG.reasons.length));setText('reason-text',CONFIG.reasons[reason]);$('reason-progress').style.width=(100*(reason+1)/CONFIG.reasons.length)+'%'}drawReason();$('prev').addEventListener('click',()=>{reason=(reason-1+CONFIG.reasons.length)%CONFIG.reasons.length;drawReason()});$('next').addEventListener('click',()=>{reason=(reason+1)%CONFIG.reasons.length;drawReason()});$('random').addEventListener('click',()=>{reason=(reason+1+Math.floor(Math.random()*Math.max(1,CONFIG.reasons.length-1)))%CONFIG.reasons.length;drawReason()});
+let compliment=0;setText('compliment-text',CONFIG.compliments[0]);$('compliment').addEventListener('click',()=>{compliment=(compliment+1)%CONFIG.compliments.length;setText('compliment-text',CONFIG.compliments[compliment])});
+CONFIG.memories.forEach((m,i)=>{const card=create('article','glass memory');const art=create('div','memory-visual');const fallback=()=>art.replaceChildren(create('span','',['☾','♡','✧'][i%3]));if(m.photo){const img=create('img');img.src=m.photo;img.alt=m.title;img.loading='lazy';img.addEventListener('error',fallback,{once:true});art.append(img)}else fallback();card.append(art,create('small','',m.tag),create('h3','',m.title),create('p','',m.text));$('memory-list').append(card)});
+const flowerMessages=['For your happiness, today and always.','For the courage to follow your dreams.','For the quiet moments you deserve.','For the laughter that lights up a day.','For every new beginning waiting for you.','For you, just because. ♡'];const flowerColors=['#f3a1c1','#dfb1f4','#f2d19c','#f5b9ad','#c5a8f4','#ef88b5'];let blooms=new Set();const flowers=[];
+for(let i=0;i<6;i++){const b=create('button','flower');b.setAttribute('aria-label','Bloom flower '+(i+1));b.setAttribute('aria-pressed','false');b.innerHTML=`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 46 Q44 68 50 88 M49 72 Q27 56 27 72 Q39 81 50 76 M51 70 Q70 54 73 69 Q67 79 51 76" fill="none" stroke="#94bc9f" stroke-width="4" stroke-linecap="round"/><g class="petals" fill="${flowerColors[i]}">${Array.from({length:6},(_,j)=>`<ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(${j*60} 50 40)"/>`).join('')}<circle cx="50" cy="40" r="8" fill="#f8e5b2"/></g></svg>`;b.addEventListener('click',()=>bloom(i));flowers.push(b);$('garden-grid').append(b)}
+function bloom(i){flowers[i].classList.add('bloom');flowers[i].setAttribute('aria-pressed','true');blooms.add(i);setText('garden-msg',flowerMessages[i]);if(blooms.size===6)setText('garden-msg','A whole garden, just for you. ♡')}
+$('bloom-all').addEventListener('click',()=>{for(let i=0;i<6;i++)bloom(i);confetti()});
+CONFIG.gifts.forEach(g=>{const b=create('button','glass gift');b.append(create('span','symbol',g.icon),create('h3','',g.title),create('span','hint','Unwrap your little gift ↗'));b.addEventListener('click',()=>{confetti();openMessage('A little gift',g.title,[g.text])});$('gift-list').append(b)});
+const wishKey='for-you-always:wish:v1';const savedWish=storage.get(wishKey);if(savedWish!==null){$('wish-input').value=savedWish;setText('wish-status','Your little wish is saved on this device. ♡');$('wish-clear').hidden=false}
+$('wish-send').addEventListener('click',()=>{const wish=$('wish-input').value.trim();if(wish){const ok=storage.set(wishKey,wish);setText('wish-status',ok?'Your wish is tucked among the stars. ♡':'Your wish has been celebrated, but this browser could not save it.');$('wish-clear').hidden=false}else setText('wish-status','A silent wish is just as beautiful. ♡');confetti()});$('wish-clear').addEventListener('click',()=>{const ok=storage.remove(wishKey);$('wish-input').value='';setText('wish-status',ok?'Your saved wish was cleared.':'Your browser could not clear the saved wish.');$('wish-clear').hidden=ok});
+const unlock=dateValue(CONFIG.capsuleUnlock);function updateCapsule(){if(unlock!==null&&Date.now()<unlock){setText('capsule-desc','A little message waiting for '+dateLabel(unlock)+'.');$('capsule-open').disabled=true;const minutes=Math.ceil((unlock-Date.now())/60000);setText('capsule-status',Math.floor(minutes/1440)+'d '+Math.floor(minutes%1440/60)+'h '+minutes%60+'m until it opens.')}else{$('capsule-open').disabled=false;setText('capsule-desc',unlock!==null?'The moment has arrived. Your message is ready.':'A message to open whenever your heart needs it.');setText('capsule-status','')}}updateCapsule();if(unlock!==null)setInterval(updateCapsule,1000);$('capsule-open').addEventListener('click',()=>{if(unlock!==null&&Date.now()<unlock)return;openMessage('A message through time','For you, whenever you need it.',[CONFIG.capsule],'Always, '+CONFIG.sender+' ♡')});
+const coords=[[50,36],[28,17],[12,40],[50,84],[88,40],[72,17]];const lit=new Set(),nodes=[];
+function updateStars(){setText('star-progress',lit.size+' of '+coords.length+' stars lit');const edges=[];for(let i=0;i<coords.length;i++){const j=(i+1)%coords.length;if(lit.has(i)&&lit.has(j))edges.push(`M ${coords[i][0]} ${coords[i][1]*.6} L ${coords[j][0]} ${coords[j][1]*.6}`)}$('star-path').setAttribute('d',edges.join(' '))}
+coords.forEach(([x,y],i)=>{const b=create('button','star-node','✦');b.style.left=x+'%';b.style.top=y+'%';b.setAttribute('aria-label','Light star '+(i+1));b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{if(lit.has(i))return;lit.add(i);b.classList.add('lit');b.setAttribute('aria-pressed','true');updateStars();if(lit.size===coords.length){confetti();openMessage('You found the secret','A heart written in the stars.', ['Of all the little lights in the universe, I hope you never forget that you are one of them.','Thank you for being the person you are. This little heart is for you. ♡'])}});nodes.push(b);$('starfield').append(b)});$('star-reset').addEventListener('click',()=>{lit.clear();nodes.forEach(n=>{n.classList.remove('lit');n.setAttribute('aria-pressed','false')});updateStars()});
+$('magic').addEventListener('click',()=>{confetti();toast('A little more love, just for you. ♡')});
+/* Original, synthesized soft bell melody. No music downloads or autoplay. */
+let audio=null,master=null,musicTimer=null,playing=false,activeNotes=new Set(),musicPending=false;
+const melody=[72,76,79,76,74,77,81,77,71,74,79,74,69,72,76,72,72,76,79,84,83,79,76,74,72,69,72,76,74,71,72,null];let noteIndex=0;
+function tone(midi,when,duration,volume){if(midi===null||!audio||!master)return;const osc=audio.createOscillator(),gain=audio.createGain();osc.type='sine';osc.frequency.value=440*2**((midi-69)/12);gain.gain.setValueAtTime(.0001,when);gain.gain.exponentialRampToValueAtTime(volume,when+.045);gain.gain.exponentialRampToValueAtTime(.0001,when+duration);osc.connect(gain);gain.connect(master);activeNotes.add(osc);osc.onended=()=>{activeNotes.delete(osc);osc.disconnect();gain.disconnect()};osc.start(when);osc.stop(when+duration+.02)}
+function playStep(){if(!playing||!audio)return;const t=audio.currentTime+.025;const i=noteIndex++%melody.length;tone(melody[i],t,.9,.13);if(i%4===0)tone([48,50,55,45,48,52,45,55][Math.floor(i/4)],t,1.6,.07)}
+function stopMusic(){playing=false;clearInterval(musicTimer);musicTimer=null;for(const osc of activeNotes){try{osc.stop()}catch{}}activeNotes.clear();if(master&&audio)master.gain.setValueAtTime(0,audio.currentTime);$('music').setAttribute('aria-pressed','false');setText('music','♫ Music off')}
+$('music').addEventListener('click',async()=>{if(musicPending)return;if(playing){stopMusic();return}musicPending=true;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw new Error('unsupported');if(!audio){audio=new AC();master=audio.createGain();master.connect(audio.destination)}await audio.resume();master.gain.setValueAtTime(.4,audio.currentTime);playing=true;noteIndex=0;playStep();musicTimer=setInterval(playStep,430);$('music').setAttribute('aria-pressed','true');setText('music','♫ Music on')}catch{stopMusic();toast('Music is not available in this browser.')}finally{musicPending=false}});document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stopMusic()});
+</script>
 </body>
-
 </html>
